@@ -53,7 +53,7 @@
 
 ## System requirements
 
-   * Mobile Security Management Server:
+   * **Mobile Security Management Server**:
       * Hardware
          * CPU: 1GHz Intel(TM) Pentium(TM) processor or equivalent
          * RAM: At least 1GB
@@ -61,26 +61,25 @@
       * Platform: Windows 2019/2016/2012 R2/2012/2008 R2/2008 (Recommended: 2012 or 2012 R2)
       * SQL Server: 2017/2017 Express/2016/2016 Epress/2014/2014 Express/2012/2012 Express/2008 R2/2008 R2 Express/ 2008/2008 Express
 
-   * Mobile Security Communication Server:
+   *  **Mobile Security Communication Server**:
       * Hardware
          * CPU: 1GHz Intel(TM) Pentium(TM) processor or equivalent
          * RAM: At least 1GB
          * Disk space: 400MB
       * Platform: Windows 2019/2016/2012 R2/2012/2008 R2/2008 (Recommended: 2012 or 2012 R2)
 
-   * Mobile Security Exchange Connector:
+   *  **Mobile Security Exchange Connector**:
       * Hardware
          * CPU: 1GHz Intel(TM) Pentium(TM) processor or equivalent
          * RAM: At least 1GB
          * Disk space: 200MB
       * Platform: Windows 2012 R2/2012/2008 R2/2008 (Recommended: 2012 or 2012 R2)
 
-   * Mobile Device
+   *  **Mobile Device**
       * iOS: 13.x, 12.x, 11.x, 10.x, 9.x, 8.x 7.x, 6.x (Space: 3 MB min)
       * Android: 10.0 (Q), 9.0 (Pie), 8.0 (Oreo), 7.1/7.0 (Nougat), 6.0 (Marshmallow), 5.1/5.0 (Lollipop), 4.4 (KitKat), 4.3/4.2/4.1 (Jelli Bean), 4.0 Ice (Cream Sandwich) (Storage Space: 8MB minimum)
 
 ## Topology / Deployment
-
 
 Mobile Security for Enterprise consists of four components:
    * Mobile Security Management Server
