@@ -1,6 +1,6 @@
-## Trend Micro Mobile Security for Enterprise
-
-* Trend Micro  Mobile Security for Enterprise 9.8 SP3
+# Trend Micro Mobile Security for Enterprise
+## Updates
+### Trend Micro  Mobile Security for Enterprise 9.8 SP3
    New:
    * Supports **latest iOS **and **Android **operating systems.
    * **Scheduled or manual component updates** ensure up-to-date pattern, security policies, and program versions
