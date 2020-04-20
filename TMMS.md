@@ -4,7 +4,7 @@
    * Agent Feature Version 9.8 SP3 list see: https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Main-Mobile-Device-A.html#GUID-888AF93D-4D8E-4652-AE52-946583933FCD, https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Supported-Mobile-Dev.html#GUID-1E922E2D-FEB5-4297-82CF-48DDAC2ED155
    * Trend Micro Update Center: https://www.trendmicro.com/download
    * Knowledge Base Trend Micro: https://success.trendmicro.com
-   * 
+   * Integrate with MDM: https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Integrating-with-Oth.html#GUID-C9BFB3D5-B928-4639-B130-E65056438FF6
 
 # Features
 
