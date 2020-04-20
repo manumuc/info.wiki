@@ -1,3 +1,6 @@
+# Information
+   * Documenation: 
+   * Data Disclosure Note: https://success.trendmicro.com/data-collection-disclosure#TMMS-Ent
 # Features
 
    * Supports **latest iOS** and **Android**operating systems.
@@ -28,6 +31,12 @@
 
    *  Introduces an **approved list** for administrators to add the applications that are detected as malware, vulnerable, privacy risk or modified applications, as safe to allow the installation of such applications on mobile devices.
 
+   * Full Version Deployment Mode) or Security Scan
+
+   * Machine Learning in Trend Micro Mobile Security (Predictive Machine Learning): Trend Micro Predictive Machine Learning uses advanced machine learning technology to correlate threat information and perform in-depth file analysis to detect emerging unknown security risks through digital DNA fingerprinting, API mapping, and other file features. 
+Predictive Machine Learning is a powerful tool that helps protect your environment from unidentified threats and zero-day attacks.
+After detecting an unknown or low-prevalence file, Mobile Security scans the file using the next generation mobile engine to extract file features and sends the report to the Predictive Machine Learning engine, hosted on the Trend Micro Smart Protection Network. Through use of malware modeling, Predictive Machine Learning compares the sample to the malware model, assigns a probability score, and determines whether the file is malicious or not. Mobile Security can prevent the affected file from installation and remind user to uninstall or remove it.
+
 
 # Updates
 ## Trend Micro  Mobile Security for Enterprise 9.8 SP3
@@ -38,11 +47,24 @@
 
 ## Trend Micro Mobile Security for Enterprise 9.8 SP2 Patch 1
 ## Trend Micro Mobile Security for Enterprise 9.8 SP2
-## Trend Micro Mobile Security for Enterprise 9.8 SP1
-## Trend Micro Mobile Security for Enterprise 9.8
-## Trend Micro Mobile Security for Enterprise 9.7 Patch 3
+## Trend Micro Mobile Security for Enterprise 9.8 SP1, March 2018
+## Trend Micro Mobile Security for Enterprise 9.8, November 2017
+## Trend Micro Mobile Security for Enterprise 9.7 Service Pack 3, June 2017
+## Trend Micro Mobile Security for Enterprise 9.7 Service Pack 2,
+## Trend Micro Mobile Security for Enterprise 9.7 Service Pack 1, May 2016  
+## Trend Micro Mobile Security for Enterprise 9.7 Patch 3, June 2017
 ## Trend Micro Mobile Security for Enterprise 9.7 Patch 2
 ## Trend Micro Mobile Security for Enterprise 9.7
+## Mobile Security for Enterprise 9.6, March 2016
+## Mobile Security for Enterprise 9.5, September 2015
+## Mobile Security for Enterprise 9.3, June 2015
+## Mobile Security for Enterprise 9.2, March 2015
+## Mobile Security for Enterprise 9.1, December 2014
+## Mobile Security for Enterprise 9.0, July 2013
+## Mobile Security for Enterprise 8.0, June 2012
+## Mobile Security for Enterprise 7.1, December 2011
+## Mobile Security for Enterprise 7.0, June 2011
+
 
 # Known Issues
 1 The _status of a mobile device_ that is displayed in the Mobile Security server does not switch to "Inactive", even after:
@@ -151,6 +173,7 @@ Mobile Device Agents can connect to the public IP address of the Communication S
 supports two types of Communication Servers: 
 _Local Communication Server_ (which is installed in the local network) and 
 the _Cloud Communication Server_ (which is installed in the cloud and maintained by Trend Micro.
+`Note: CCS does not support Active Directory as User authentication method; onlly Enrollment key is supported`
 
 **Exchange Connector**
 if you want to manage Android or iOS mobile devices that use Exchange ActiveSync service.
