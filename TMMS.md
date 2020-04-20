@@ -123,7 +123,12 @@ This known issue occurs because of limitations on the Android 8.0 operating syst
 
 # Questions
 - What is need to see all IOS devices in TMCM/Apex Central?
-- is steh APN key needed: 
+- is the APN key needed:
+APNs Certificate
+Full Version deployment mode: yes, Security Scan deployment mode:  with unlisted MDM vendor only.
+The Mobile Security Communication Server communicates through the Apple Push Notification Service (APNs) to iOS devices.
+Required, if you want to manage iOS mobile devices
+
 - How to integrate with Airwatch?
 - Retriction Airwatch / Cloud Communication Server
 
