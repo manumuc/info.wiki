@@ -1,6 +1,6 @@
 # Trend Micro Mobile Security for Enterprise
 
-   * Supports **latest iOS** and **Android **operating systems.
+   * Supports **latest iOS** and **Android**operating systems.
    * **Scheduled or manual component updates** ensure up-to-date pattern, security policies, and program versions
    * **Logon authentication** prevents unauthorized access to mobile devices
    *  **Uninstallation protection** using a preset password
@@ -88,27 +88,28 @@ Mobile Security for Enterprise consists of four components:
    * Exchange Connector
    * Mobile Device Agents (the Mobile Security clients)
 
-Depending on your network topology and needs, you may install the necessary components only.
-Mobile Security Management Server: 
+`_**Depending on your network topology and needs, you may install the necessary components only.**_`
+
+**Mobile Security Management Server**
 allows you to control Mobile Device Agents from the administration Web console. 
 Once mobile devices are enrolled with the server, you can configure Mobile Device Agent policies and perform updates.
 
-Mobile Security Communication Server
+**Mobile Security Communication Server**
 handles communications between the Mobile Security Management Server and Mobile Device Agents.
 Mobile Device Agents can connect to the public IP address of the Communication Server.
 
-Mobile Security for Enterprise 
+**Mobile Security for Enterprise**
 supports two types of Communication Servers: 
-Local Communication Server (which is installed in the local network) and 
-the Cloud Communication Server (which is installed in the cloud and maintained by Trend Micro.
+_Local Communication Server_ (which is installed in the local network) and 
+the _Cloud Communication Server_ (which is installed in the cloud and maintained by Trend Micro.
 
-Exchange Connector
+**Exchange Connector**
 if you want to manage Android or iOS mobile devices that use Exchange ActiveSync service.
 
-Mobile Device Agent (Mobile Security Client) 
+**Mobile Device Agent** (Mobile Security Client) 
 Install the Mobile Device Agent (the Mobile Security client program) on supported platforms using one of the following methods:
-   * Email notification
-   * Manual installation
+   * _Email notification_
+   *_ Manual installation_
 
 
 ## Installation
