@@ -18,17 +18,17 @@
       * create a list of apps for the users to install on mobile devices through Enterprise Applications
       * lock, locate, or wipe the data off mobile devices remotely
       * authenticate a batch of mobile devices using their IMEI numbers and/or Wi-Fi MAC addresses.
-   *  Supports full integration with TMCM 7.0.
-   *  Supports scanning mobile devices for the following:
+   *  Supports **full integration** with TMCM 7.0.
+   *  Supports **scanning mobile devices** for the following:
       * malicious SSL certificates
       * malicious iOS profiles (iOS only)
       * network traffic decryption
       * unsafe access points (Wi-Fi)
       * developer options and USB debugging (Android only)
       * modified applications
-   *  Introduces new widgets, administrator notifications and reports for malicious SSL certificate, malicious iOS profile, network traffic decryption, unsafe access point (Wi-Fi), developer options, USB debugging, modified applications, and rooted/jailbroken mobile devices.
+   *  Introduces **new widgets**, **administrator notifications** and **reports **for _malicious SSL certificate_, _malicious iOS profile_, _network traffic decryption_, _unsafe access point_ (Wi-Fi), _developer options_, **USB debugging**, _modified applications_, and _rooted/jailbroken_ mobile devices.
 
-   *  Introduces an approved list for administrators to add the applications that are detected as malware, vulnerable, privacy risk or modified applications, as safe to allow the installation of such applications on mobile devices.
+   *  Introduces an **approved list** for administrators to add the applications that are detected as malware, vulnerable, privacy risk or modified applications, as safe to allow the installation of such applications on mobile devices.
 
 * Trend Micro Mobile Security for Enterprise 9.8 SP2 Patch 1
 * Trend Micro Mobile Security for Enterprise 9.8 SP2
