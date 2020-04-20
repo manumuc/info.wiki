@@ -1,8 +1,12 @@
 # Information
    * Documenation: 
    * Data Disclosure Note: https://success.trendmicro.com/data-collection-disclosure#TMMS-Ent
+   * Agent Feature Version 9.8 SP3 list see: https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Main-Mobile-Device-A.html#GUID-888AF93D-4D8E-4652-AE52-946583933FCD, https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Supported-Mobile-Dev.html#GUID-1E922E2D-FEB5-4297-82CF-48DDAC2ED155
+
 # Features
 
+   * Agent Feature Version 9.8 SP3 list see: https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Main-Mobile-Device-A.html#GUID-888AF93D-4D8E-4652-AE52-946583933FCD
+https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Supported-Mobile-Dev.html#GUID-1E922E2D-FEB5-4297-82CF-48DDAC2ED155
    * Supports **latest iOS** and **Android**operating systems.
    * **Scheduled or manual component updates** ensure up-to-date pattern, security policies, and program versions
    * **Logon authentication** prevents unauthorized access to mobile devices
@@ -119,6 +123,7 @@ This known issue occurs because of limitations on the Android 8.0 operating syst
 
 # Questions
 - What is need to see all IOS devices in TMCM/Apex Central?
+- is steh APN key needed: 
 - How to integrate with Airwatch?
 - Retriction Airwatch / Cloud Communication Server
 
@@ -153,6 +158,8 @@ This known issue occurs because of limitations on the Android 8.0 operating syst
 
 # Topology / Deployment
 
+System components: https://docs.trendmicro.com/all/ent/tmms-ee/v9.8_sp3/en-us/tmms-ee_9.8_sp3_ssdm_olh_server/Components-of-produc.html#GUID-4E67AB06-A565-4BBE-B6F2-2CACBE116736
+
 Mobile Security for Enterprise consists of four components:
    * Mobile Security Management Server
    * Mobile Security Communication Server
@@ -168,9 +175,7 @@ Once mobile devices are enrolled with the server, you can configure Mobile Devic
 **Mobile Security Communication Server**
 handles communications between the Mobile Security Management Server and Mobile Device Agents.
 Mobile Device Agents can connect to the public IP address of the Communication Server.
-
-**Mobile Security for Enterprise**
-supports two types of Communication Servers: 
+it supports two types of Communication Servers: 
 _Local Communication Server_ (which is installed in the local network) and 
 the _Cloud Communication Server_ (which is installed in the cloud and maintained by Trend Micro.
 `Note: CCS does not support Active Directory as User authentication method; onlly Enrollment key is supported`
@@ -179,6 +184,7 @@ the _Cloud Communication Server_ (which is installed in the cloud and maintained
 if you want to manage Android or iOS mobile devices that use Exchange ActiveSync service.
 
 **Mobile Device Agent** (Mobile Security Client) 
+To download updates and allow remote management, Mobile Device Agent must enroll to the Mobile Security Management Server. 
 Install the Mobile Device Agent (the Mobile Security client program) on supported platforms using one of the following methods:
    * _Email notification_
    *_ Manual installation_
@@ -188,6 +194,10 @@ Install the Mobile Device Agent (the Mobile Security client program) on supporte
 
 ## Preinstallation
 
+- Get Full License Key / Activation Key: enables all features, even an old license already expired
+Note: After the Evaluation version license expires, all program features will be disabled. Mobile Device Agent will be unable to obtain updates from the server, making anti-malware components susceptible to the latest security risks.
+
+If your license expires, you will need to register the Mobile Security Management Server with a new Activation Code. 
 
 ## Installation
 
