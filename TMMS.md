@@ -1,4 +1,4 @@
-# Trend Micro Mobile Security for Enterprise
+# Features
 
    * Supports **latest iOS** and **Android**operating systems.
    * **Scheduled or manual component updates** ensure up-to-date pattern, security policies, and program versions
@@ -29,29 +29,79 @@
    *  Introduces an **approved list** for administrators to add the applications that are detected as malware, vulnerable, privacy risk or modified applications, as safe to allow the installation of such applications on mobile devices.
 
 
-## Updates
-### Trend Micro  Mobile Security for Enterprise 9.8 SP3
+# Updates
+## Trend Micro  Mobile Security for Enterprise 9.8 SP3
    New:
    * **Integrated with Trend Micro Apex Central** and supports **Security Scan mode with Apex Central**.
    * **Integrated with BlackBerry UEM** mobile device management solution and provides **security scan for Android and iOS** mobile devices.
    * Fixes some known bugs.
 
-### Trend Micro Mobile Security for Enterprise 9.8 SP2 Patch 1
-### Trend Micro Mobile Security for Enterprise 9.8 SP2
-### Trend Micro Mobile Security for Enterprise 9.8 SP1
-### Trend Micro Mobile Security for Enterprise 9.8
-### Trend Micro Mobile Security for Enterprise 9.7 Patch 3
-### Trend Micro Mobile Security for Enterprise 9.7 Patch 2
-### Trend Micro Mobile Security for Enterprise 9.7
+## Trend Micro Mobile Security for Enterprise 9.8 SP2 Patch 1
+## Trend Micro Mobile Security for Enterprise 9.8 SP2
+## Trend Micro Mobile Security for Enterprise 9.8 SP1
+## Trend Micro Mobile Security for Enterprise 9.8
+## Trend Micro Mobile Security for Enterprise 9.7 Patch 3
+## Trend Micro Mobile Security for Enterprise 9.7 Patch 2
+## Trend Micro Mobile Security for Enterprise 9.7
 
+# Known Issues
+1 The _status of a mobile device_ that is displayed in the Mobile Security server does not switch to "Inactive", even after:
+   - the _Android _Mobile Device Agent is uninstalled.
+   - the _iOS_ "MDM Enrollment Profile" is removed from the mobile device. This can happen if the Android Mobile Device Agent is uninstalled or the iOS "MDM Enrollment Profile" is removed from the mobile device when it was not connected to the network. As a result, the Mobile Security server keeps displaying the mobile device in the Device list even after the Mobile Security client is uninstalled on the mobile device. However, the mobile device status changes to "Out of Sync".
 
-* Questions
+2 The Exchange ActiveSync provisioning policy does not contain user name and email address information. This happens if the user name or email address is not configured for the iOS mobile device. To resolve this issue, configure the Active Directory from "Administrator > Active Directory Settings", and then add the user from the Active Directory again.
+
+3 Mobile Security is unable to _read the phone number_ from _Android _mobile devices. Mobile Security requires the default Android API to read the phone number from the mobile device. If the mobile device does not use the default Android API, Mobile Security is unable to read the phone number. This can also happen if the phone number is not stored on the operator's database instead of the SIM card.
+
+4 Users are unable to _upgrade from the non-customized application package to a customized application package_. Since the customized and non-customized application packages use different certificates for authentication, the non-customized application package cannot be upgraded to the customized one, or vice versa. To resolve this issue, _manually remove_ Mobile Security from the mobile phone and then install the customized application package.
+
+5 Sometimes the Android or iOS mobile device agents do _not receive the policy update and/or remote lock/wipe/locate instruction_ from the server. If the network connection between the client and the server is not stable, this known issue may occur.
+
+6 Sometimes an _Android_ mobile device using Exchange ActiveSync does not display the _correct status in Exchange ActiveSync Devices tab_ in Mobile Security. This happens if the Mobile Security Management Server is unable to get the correct mobile device identity from the Exchange Server.
+
+7 The Mobile Device Agents are sometimes unable to _connect to the Cloud Communication Server (CCS)_ . The Mobile Device Agents connect with the Cloud Communication Server through the Internet. This known issue may occur if the connection between the mobile device and the Cloud Communication Server is not stable.
+
+8 Microsoft Internet Explorer(TM) crashes while using Trend Micro Mobile Security administration web console. If the Mobile Security administration web console is not closed on Internet Explorer for some time (depending on the memory size), memory leak occurs and causes Internet Explorer to crash. For details, refer to the following link: http://support.microsoft.com/kb/982094/en-us
+
+9 Mobile Security displays the Exchange Connector status as Connected, even when the Exchange Connector is uninstalled from the computer. Moreover, Mobile Security is unable to reinstall the Exchange Connector because the setup program is unable to connect to the Mobile Security server. This happens when the Exchange Connector is uninstalled while it is disconnected from the Mobile Security Management Server. The Management Server is unable to receive the uninstallation notification from the Exchange Connector, and therefore displays the wrong status.
+If the Mobile Security displays the Exchange Connector status as Connected, it will not connect to another Exchange Connector. To resolve this known issue:
+   1. Log on to the Mobile Security administration web console.
+   2. Using the same web browser, open the following URL: https://<server>:<port>/mdm/cgi/web_service.dll?tmms_action=mdm_register_new_connector
+   3. Replace <server> and <port> with the actual Mobile Security Management Server host name/IP address and port number.
+   4. Press "Enter".  The following message should appear. { "error_code" : 1, "message" : "Success", "timestamp" : xxxxxxxxxx } Where, xxxxxxxxxx displays the current timestamp. After performing the above steps, Mobile Security will reset the Exchange Server Integration settings, and you should be able to install the Exchange Connector.
+
+10 Unable to _access some external web services_ when Trend Micro Mobile Security is deployed in _pure IPv6_ environment. This happens when the external web services do not support IPv6.
+
+11 Unable to _access SMTP server or Active Directory_ when Management Server connects these servers using _IPv6_. The Management Server is unable to access the SMTP Server or Active Directory when using IPv6.
+
+12 Sometimes, _iOS _Mobile Device Agents are _unable to enroll_ with the Mobile Security server. This happens when the SCEP server uses IPv6 numeric address to enroll iOS mobile devices. To resolve this known issue, configure _SCEP using the domain name_ on Mobile Security Web console.
+
+13 Mobile Security is _unable to remove Microsoft Exchange email account_ on some mobile devices. This known issue occurs when performing selective wipe on mobile devices running _Android 5.0 or later_, because of limitations in the operating system.
+
+14 Mobile Security is _unable to run a cloud scan and perform policy updates_ on Android devices that are on battery save mode. This known issue affects devices running on Android _5.0 or later_. When the device is on battery save mode, the network connection is disabled and Mobile Security is unable to run a cloud scan or perform policy updates.
+
+15 Mobile Security is unable to _acquire the Bluetooth MAC addresses_ of mobile devices running _Android 6.0 or later_. This known issue occurs because of limitations on the operating system. As a result, Mobile Security does not display the Bluetooth MAC addresses of affected devices on Mobile Security web console.
+
+16 Mobile Security is unable to _acquire the Wi-Fi MAC addresses or IMEI_ of mobile devices running _Android 7.0 or later_. This known issue occurs because of limitations on the operating system. As a result, Mobile Security does not display the IMEI or Wi-Fi MAC addresses of affected devices on Mobile Security web console.
+
+17 Devices running _Android 7.0 or later_ do not show the _correct encryption status_ when the devices use Pattern mode as screen lock type. This known issue occurs because of limitations on the Android 7.0 operating system.
+
+18 Mobile Security is unable to reset the password of mobile devices running Android 7.0 or later. This known issue occurs because of limitations on the Android 7.0 operating system.
+
+19 Trend Micro Mobile Device Agent can be _disabled for realtime scan_ on _Android 8_. 
+This known issue occurs because of limitations on the Android 8.0 operating system. This known issue occurs when performing system setting: Settings -> Apps & Notifications -> App info -> TMMS -> Battery -> Turn OFF Background activity on Android 8. On turning off the background activity, the Mobile Device Agent will be automatically stopped by the operating system, and therefore, cannot perform realtime scan.
+
+20 Trend Micro Mobile Device Agent cannot display _Wi-Fi MAC address_ on _Android_ mobile devices. (limitations on the Android 8.0  operating system. Therefore, the Mobile Device Agent cannot display the Wi-Fi MAC address on the About screen.)
+
+21 Mobile Security does not detect _malicious iOS_ profiles on _iOS 11_ (occurs because of limitations on the iOS 11.0 operating system.
+
+# Questions
 - What is need to see all IOS devices in TMCM/Apex Central?
 - How to integrate with Airwatch?
 - Retriction Airwatch / Cloud Communication Server
 
 
-## System requirements
+# System requirements
 
    * **Mobile Security Management Server**:
       * Hardware
@@ -79,7 +129,7 @@
       * iOS: 13.x, 12.x, 11.x, 10.x, 9.x, 8.x 7.x, 6.x (Space: 3 MB min)
       * Android: 10.0 (Q), 9.0 (Pie), 8.0 (Oreo), 7.1/7.0 (Nougat), 6.0 (Marshmallow), 5.1/5.0 (Lollipop), 4.4 (KitKat), 4.3/4.2/4.1 (Jelli Bean), 4.0 Ice (Cream Sandwich) (Storage Space: 8MB minimum)
 
-## Topology / Deployment
+# Topology / Deployment
 
 Mobile Security for Enterprise consists of four components:
    * Mobile Security Management Server
@@ -111,17 +161,29 @@ Install the Mobile Device Agent (the Mobile Security client program) on supporte
    *_ Manual installation_
 
 
+# Installation
+
+## Preinstallation
+
+
 ## Installation
 
-### Preinstallation
-
-
-### Installation
-
-### Notes
+## Notes
    * On a web browser where you have accessed Trend Micro Mobile Security web console, clear the web browser cache after upgrading to Mobile Security 9.8 SP3.
    * Trend Micro cannot guarantee compatibility between Mobile Security and file system encryption software. 
 Software products that offer similar features, such as anti-malware scanning, SMS management, and firewall protection, may also be incompatible with Mobile Security. 
 You may be prompted to uninstall these software products before you can install Mobile Security on your mobile device.
 
-### Installation Order
+## Installation Order
+   1, SQL (if not express from installation
+   2, Management
+   3, (opt) Communication (if not cloud)
+   4, (opt) Exchange Connector
+   5, (opt) Connect to MobileIron or Airwatch 
+   6, Security Agents  
+
+# Post Installation Tasks
+
+
+# Update Tasks
+
