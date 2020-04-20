@@ -78,3 +78,50 @@
    * Mobile Device
       * iOS: 13.x, 12.x, 11.x, 10.x, 9.x, 8.x 7.x, 6.x (Space: 3 MB min)
       * Android: 10.0 (Q), 9.0 (Pie), 8.0 (Oreo), 7.1/7.0 (Nougat), 6.0 (Marshmallow), 5.1/5.0 (Lollipop), 4.4 (KitKat), 4.3/4.2/4.1 (Jelli Bean), 4.0 Ice (Cream Sandwich) (Storage Space: 8MB minimum)
+
+## Topology / Deployment
+
+
+Mobile Security for Enterprise consists of four components:
+   * Mobile Security Management Server
+   * Mobile Security Communication Server
+   * Exchange Connector
+   * Mobile Device Agents (the Mobile Security clients)
+
+Depending on your network topology and needs, you may install the necessary components only.
+Mobile Security Management Server: 
+allows you to control Mobile Device Agents from the administration Web console. 
+Once mobile devices are enrolled with the server, you can configure Mobile Device Agent policies and perform updates.
+
+Mobile Security Communication Server
+handles communications between the Mobile Security Management Server and Mobile Device Agents.
+Mobile Device Agents can connect to the public IP address of the Communication Server.
+
+Mobile Security for Enterprise 
+supports two types of Communication Servers: 
+Local Communication Server (which is installed in the local network) and 
+the Cloud Communication Server (which is installed in the cloud and maintained by Trend Micro.
+
+Exchange Connector
+if you want to manage Android or iOS mobile devices that use Exchange ActiveSync service.
+
+Mobile Device Agent (Mobile Security Client) 
+Install the Mobile Device Agent (the Mobile Security client program) on supported platforms using one of the following methods:
+   * Email notification
+   * Manual installation
+
+
+## Installation
+
+### Preinstallation
+
+
+### Installation
+
+### Notes
+   * On a web browser where you have accessed Trend Micro Mobile Security web console, clear the web browser cache after upgrading to Mobile Security 9.8 SP3.
+   * Trend Micro cannot guarantee compatibility between Mobile Security and file system encryption software. 
+Software products that offer similar features, such as anti-malware scanning, SMS management, and firewall protection, may also be incompatible with Mobile Security. 
+You may be prompted to uninstall these software products before you can install Mobile Security on your mobile device.
+
+### Installation Order
